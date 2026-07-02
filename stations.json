@@ -1,0 +1,1560 @@
+{
+    "Bakerloo": [
+        {
+            "name": "Baker Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Charing Cross Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Elephant & Castle Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "Embankment Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Edgware Road (Bakerloo) Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Harrow & Wealdstone Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Harlesden Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Kenton Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Kilburn Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Kensal Green Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Lambeth North Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Maida Vale Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Marylebone Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "North Wembley Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Oxford Circus Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Paddington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Piccadilly Circus Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Queen's Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Regent's Park Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Stonebridge Park Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "South Kenton Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Willesden Junction Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Warwick Avenue Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Waterloo Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Wembley Central Underground Station",
+            "zone": "4"
+        }
+    ],
+    "Central": [
+        {
+            "name": "Barkingside Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Buckhurst Hill Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Bethnal Green Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Bond Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Bank Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Chancery Lane Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Chigwell Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Debden Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "East Acton Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Ealing Broadway Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Epping Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Fairlop Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Greenford Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Grange Hill Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Gants Hill Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Holborn Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Hanger Lane Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Hainault Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Holland Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Loughton Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Lancaster Gate Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Liverpool Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Leyton Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Leytonstone Underground Station",
+            "zone": "3+4"
+        },
+        {
+            "name": "Marble Arch Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Mile End Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "North Acton Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Newbury Park Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Notting Hill Gate Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "Northolt Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Oxford Circus Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Perivale Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Queensway Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Redbridge Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Ruislip Gardens Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Roding Valley Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Shepherd's Bush (Central) Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Snaresbrook Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "St. Paul's Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "South Ruislip Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Stratford Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "South Woodford Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Tottenham Court Road Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Theydon Bois Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "White City Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Woodford Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "West Ruislip Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Wanstead Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "West Acton Underground Station",
+            "zone": "3"
+        }
+    ],
+    "Circle": [
+        {
+            "name": "Aldgate Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Barbican Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Blackfriars Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Baker Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Bayswater Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Cannon Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Embankment Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Edgware Road (Circle Line) Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Euston Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Farringdon Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Goldhawk Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Great Portland Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Gloucester Road Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Hammersmith (H&C Line) Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "High Street Kensington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "King's Cross St. Pancras Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Ladbroke Grove Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Latimer Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Liverpool Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Moorgate Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Monument Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Mansion House Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Notting Hill Gate Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "Paddington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Paddington (H&C Line)-Underground",
+            "zone": "1"
+        },
+        {
+            "name": "Royal Oak Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Shepherd's Bush Market Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "St. James's Park Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "South Kensington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Sloane Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Temple Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Tower Hill Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Victoria Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Wood Lane Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Westminster Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Westbourne Park Underground Station",
+            "zone": "2"
+        }
+    ],
+    "District": [
+        {
+            "name": "Acton Town Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Aldgate East Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Bromley-by-Bow Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "Becontree Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Blackfriars Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Barking Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Barons Court Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Bow Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Bayswater Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Cannon Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Chiswick Park Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Dagenham East Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Dagenham Heathway Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Ealing Broadway Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Ealing Common Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Earl's Court Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "East Ham Underground Station",
+            "zone": "3+4"
+        },
+        {
+            "name": "Embankment Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Elm Park Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "East Putney Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Edgware Road (Circle Line) Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Fulham Broadway Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Gunnersbury Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Gloucester Road Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Hornchurch Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Hammersmith (Dist&Picc Line) Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "High Street Kensington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Kensington (Olympia) Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Kew Gardens Underground Station",
+            "zone": "3+4"
+        },
+        {
+            "name": "Mile End Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Monument Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Mansion House Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Notting Hill Gate Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "Paddington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Plaistow Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Parsons Green Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Putney Bridge Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Richmond Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Ravenscourt Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Stamford Brook Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Southfields Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Stepney Green Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "St. James's Park Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "South Kensington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Sloane Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Temple Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Turnham Green Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Tower Hill Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Upminster Bridge Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Upton Park Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Upminster Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Upney Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Victoria Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "West Brompton Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "West Ham Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "Wimbledon Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Wimbledon Park Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "West Kensington Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Whitechapel Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Westminster Underground Station",
+            "zone": "1"
+        }
+    ],
+    "Hammersmith & City": [
+        {
+            "name": "Aldgate East Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Bromley-by-Bow Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "Barbican Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Barking Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Baker Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Bow Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "East Ham Underground Station",
+            "zone": "3+4"
+        },
+        {
+            "name": "Edgware Road (Circle Line) Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Euston Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Farringdon Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Goldhawk Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Great Portland Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Hammersmith (H&C Line) Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "King's Cross St. Pancras Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Ladbroke Grove Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Latimer Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Liverpool Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Mile End Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Moorgate Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Paddington (H&C Line)-Underground",
+            "zone": "1"
+        },
+        {
+            "name": "Plaistow Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Royal Oak Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Shepherd's Bush Market Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Stepney Green Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Upton Park Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "West Ham Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "Wood Lane Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Whitechapel Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Westbourne Park Underground Station",
+            "zone": "2"
+        }
+    ],
+    "Jubilee": [
+        {
+            "name": "Bermondsey Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Bond Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Baker Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Canning Town Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "Canons Park Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Canada Water Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Canary Wharf Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Dollis Hill Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Finchley Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Green Park Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Kilburn Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Kingsbury Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "London Bridge Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Neasden Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "North Greenwich Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "Queensbury Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "St. John's Wood Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Stratford Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "Stanmore Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Swiss Cottage Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Southwark Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "West Ham Underground Station",
+            "zone": "2/3"
+        },
+        {
+            "name": "West Hampstead Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Willesden Green Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Waterloo Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Westminster Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Wembley Park Underground Station",
+            "zone": "4"
+        }
+    ],
+    "Metropolitan": [
+        {
+            "name": "Aldgate Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Amersham Underground Station",
+            "zone": "9"
+        },
+        {
+            "name": "Barbican Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Baker Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Chalfont & Latimer Underground Station",
+            "zone": "8"
+        },
+        {
+            "name": "Chesham Underground Station",
+            "zone": "9"
+        },
+        {
+            "name": "Croxley Underground Station",
+            "zone": "7"
+        },
+        {
+            "name": "Chorleywood Underground Station",
+            "zone": "7"
+        },
+        {
+            "name": "Eastcote Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Euston Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Farringdon Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Finchley Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Great Portland Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Hillingdon Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Harrow-on-the-Hill Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Ickenham Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "King's Cross St. Pancras Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Liverpool Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Moorgate Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Moor Park Underground Station",
+            "zone": "6+7"
+        },
+        {
+            "name": "North Harrow Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Northwick Park Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Northwood Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Northwood Hills Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Pinner Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Preston Road Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Rickmansworth Underground Station",
+            "zone": "7"
+        },
+        {
+            "name": "Ruislip Manor Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Ruislip Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Rayners Lane Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Uxbridge Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Watford Underground Station",
+            "zone": "7"
+        },
+        {
+            "name": "West Harrow Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Willesden Green Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Wembley Park Underground Station",
+            "zone": "4"
+        }
+    ],
+    "Northern": [
+        {
+            "name": "Battersea Power Station Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Archway Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Angel Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Balham Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Bank Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Borough Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Burnt Oak Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Brent Cross Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Belsize Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Chalk Farm Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Charing Cross Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Colindale Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Clapham Common Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Clapham North Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Clapham South Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Colliers Wood Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Camden Town Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Elephant & Castle Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "East Finchley Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Edgware Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Embankment Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Euston Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Finchley Central Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Goodge Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Golders Green Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "High Barnet Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Hendon Central Underground Station",
+            "zone": "3+4"
+        },
+        {
+            "name": "Highgate Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Hampstead Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Kennington Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "Kentish Town Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "King's Cross St. Pancras Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "London Bridge Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Leicester Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Morden Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Moorgate Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Mill Hill East Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Mornington Crescent Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Old Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Oval Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Stockwell Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "South Wimbledon Underground Station",
+            "zone": "3+4"
+        },
+        {
+            "name": "Totteridge & Whetstone Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Tooting Bec Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Tooting Broadway Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Tottenham Court Road Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Tufnell Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "West Finchley Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Waterloo Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Woodside Park Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Warren Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Nine Elms Underground Station",
+            "zone": "1"
+        }
+    ],
+    "Piccadilly": [
+        {
+            "name": "Acton Town Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Alperton Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Arnos Grove Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Arsenal Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Bounds Green Underground Station",
+            "zone": "3+4"
+        },
+        {
+            "name": "Boston Manor Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Barons Court Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Caledonian Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Covent Garden Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Cockfosters Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Eastcote Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Ealing Common Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Earl's Court Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "Finsbury Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Green Park Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Gloucester Road Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Holborn Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Hillingdon Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Hatton Cross Underground Station",
+            "zone": "5+6"
+        },
+        {
+            "name": "Hyde Park Corner Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Heathrow Terminal 4 Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Heathrow Terminal 5 Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Heathrow Terminals 2 & 3 Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Hammersmith (Dist&Picc Line) Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Hounslow Central Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Hounslow East Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Hounslow West Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Holloway Road Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Ickenham Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Knightsbridge Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "King's Cross St. Pancras Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Leicester Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Manor House Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "North Ealing Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Northfields Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Oakwood Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "Osterley Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Piccadilly Circus Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Park Royal Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Ruislip Manor Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Ruislip Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Russell Square Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Rayners Lane Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "South Ealing Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Southgate Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "South Harrow Underground Station",
+            "zone": "5"
+        },
+        {
+            "name": "South Kensington Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Sudbury Hill Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Sudbury Town Underground Station",
+            "zone": "4"
+        },
+        {
+            "name": "Turnham Green Underground Station",
+            "zone": "2+3"
+        },
+        {
+            "name": "Turnpike Lane Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Uxbridge Underground Station",
+            "zone": "6"
+        },
+        {
+            "name": "Wood Green Underground Station",
+            "zone": "3"
+        }
+    ],
+    "Victoria": [
+        {
+            "name": "Blackhorse Road Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Brixton Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Euston Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Finsbury Park Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Green Park Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Highbury & Islington Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "King's Cross St. Pancras Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Oxford Circus Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Pimlico Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Stockwell Underground Station",
+            "zone": "2"
+        },
+        {
+            "name": "Seven Sisters Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Tottenham Hale Underground Station",
+            "zone": "3"
+        },
+        {
+            "name": "Victoria Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Vauxhall Underground Station",
+            "zone": "1+2"
+        },
+        {
+            "name": "Warren Street Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Walthamstow Central Underground Station",
+            "zone": "3"
+        }
+    ],
+    "Waterloo & City": [
+        {
+            "name": "Bank Underground Station",
+            "zone": "1"
+        },
+        {
+            "name": "Waterloo Underground Station",
+            "zone": "1"
+        }
+    ]
+}
